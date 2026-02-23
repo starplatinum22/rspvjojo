@@ -1,0 +1,51 @@
+body{
+    margin: 0;
+    background-color: black;
+}
+header{
+    background-color: black;
+    position: fixed;
+    width: 100%;
+    z-index: 2;
+    
+}
+.jojo{
+    height: 100px;
+    
+}
+.backround{
+    width: 100%;
+    margin-top: 100px;
+    filter:brightness(40%) ;
+   
+}
+.steel{
+    position: flex;
+    text-align: center;
+    z-index: 3;
+    color: white;
+}
+.info{
+    text-align: center;
+    position: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+.date{
+    background-color: rgb(255, 217, 0);
+    display: inline-block;
+    width: 250px;
+    height: 250px;
+}
+.location{
+    background-color: rgb(255, 217, 0);
+    display: inline-block;
+    width: 250px;
+    height: 250px;
+}
+.dresscode{
+    background-color: rgb(255, 217, 0);
+    display: inline-block;
+    width: 250px;
+    height: 250px;
+}
